@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Clínica Dra. Gabriella Melo — Bacabal e São Luís</title>
+<meta name="description" content="Harmonização facial e corporal, Método GM POWER de emagrecimento, botox, bioestimuladores e criolipólise em Bacabal e São Luís. Agende pelo WhatsApp.">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --verde:#0d3b2e; --verde-2:#14532d; --verde-claro:#1e6b4f; --verde-noite:#07231a;
+  --dourado:#b8912f; --dourado-claro:#e3c878;
+  --off:#f8f6f0; --branco:#ffffff; --texto:#22332a; --muted:#5c6f63;
+  --linha:#e2e7dc; --zap:#1c9d4d; --zap-escuro:#147a3c;
+  --sombra:0 24px 48px -18px rgba(13,59,46,.22);
+  --sombra-suave:0 8px 24px -10px rgba(13,59,46,.14);
+  --raio:20px; --raio-grande:30px;
+  --pad-x:clamp(1.1rem,4vw,2rem);
+  --sec-y:clamp(3rem,7vw,5.5rem);
+  --banner-h:2rem;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--banner-h) + 5.5rem)}
+body{
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  background:
+    radial-gradient(1100px 520px at 88% -120px,rgba(227,200,120,.20),transparent 62%),
+    radial-gradient(900px 480px at -180px 34%,rgba(30,107,79,.10),transparent 60%),
+    var(--off);
+  color:var(--texto);line-height:1.7;font-size:clamp(.98rem,.94rem + .2vw,1.06rem);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;
+  padding-top:var(--banner-h);
+}
+img{max-width:100%}
+a:focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:6px}
+.banner{position:fixed;inset:0 0 auto 0;height:var(--banner-h);z-index:200;background:var(--verde-noite);color:var(--dourado-claro);display:grid;place-items:center;text-align:center;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:0 .5rem}
+.wrap{width:min(1180px,calc(100% - var(--pad-x)*2));margin-inline:auto}
+
+/* Reveal on scroll (JS adiciona .on; sem JS, tudo visível) */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.on{opacity:1;transform:none}
+
+/* Header */
+header{position:sticky;top:var(--banner-h);z-index:100;background:rgba(248,246,240,.88);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(226,231,220,.9)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.marca{display:flex;align-items:center;gap:.85rem;text-decoration:none;min-width:0}
+.monograma{width:46px;height:46px;flex:0 0 46px;border:1.5px solid var(--dourado);border-radius:50%;display:grid;place-items:center;font-family:Georgia,"Times New Roman",serif;font-size:1.05rem;letter-spacing:.04em;color:var(--verde);background:var(--branco)}
+.marca-nome{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.1rem,2.4vw,1.32rem);color:var(--verde);line-height:1.15;white-space:nowrap}
+.marca-sub{display:block;font-size:.6rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--verde-claro);margin-top:.15rem;white-space:nowrap}
+nav{display:flex;align-items:center;gap:clamp(1rem,2.6vw,2rem)}
+nav a{color:var(--texto);text-decoration:none;font-size:.92rem;font-weight:600;position:relative;padding:.25rem 0}
+nav a:not(.btn):after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--dourado);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+nav a:not(.btn):hover{color:var(--verde-claro)}
+nav a:not(.btn):hover:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#23b357,var(--zap));color:#fff;text-decoration:none;font-weight:700;font-size:.98rem;padding:.9rem 1.8rem;border-radius:999px;box-shadow:0 14px 28px -10px rgba(28,157,77,.55);transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 18px 34px -10px rgba(28,157,77,.6)}
+.btn:active{transform:translateY(0)}
+.btn-header{padding:.62rem 1.4rem;font-size:.9rem}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;color:var(--verde);text-decoration:none;font-weight:700;font-size:.98rem;padding:.87rem 1.6rem;border:1.5px solid var(--verde);border-radius:999px;background:rgba(255,255,255,.5);transition:background .2s ease,transform .2s ease}
+.btn-ghost:hover{background:rgba(13,59,46,.07);transform:translateY(-2px)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center;padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2rem,4vw,3.2rem)}
+.eyebrow{display:flex;align-items:center;gap:.7rem;font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--dourado)}
+.eyebrow:before{content:"";width:34px;height:1.5px;background:var(--dourado);flex:0 0 auto}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.35rem,1.6rem + 3.4vw,3.9rem);line-height:1.13;color:var(--verde);margin:1.25rem 0 1.15rem;letter-spacing:.002em;text-wrap:balance}
+h1 em{font-style:italic;color:var(--dourado)}
+.hero p.lead{font-size:clamp(1.02rem,.97rem + .35vw,1.14rem);color:var(--muted);max-width:34rem;margin-bottom:2rem}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+.hero-nota{margin-top:1.6rem;font-size:.88rem;color:var(--muted)}
+.hero-nota b{color:var(--verde)}
+.hero-foto{position:relative;margin:0;max-width:520px;width:100%;justify-self:end}
+.hero-foto:before{content:"";position:absolute;inset:20px -20px -20px 20px;border:1.5px solid var(--dourado);border-radius:var(--raio-grande);z-index:0}
+.hero-foto img{position:relative;z-index:1;display:block;width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:center 28%;border-radius:var(--raio-grande);box-shadow:var(--sombra)}
+.hero-foto figcaption{position:absolute;z-index:2;left:1.2rem;right:1.2rem;bottom:1.2rem;background:rgba(7,35,26,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-family:Georgia,serif;font-style:italic;font-size:clamp(.94rem,.9rem + .3vw,1.05rem);line-height:1.5;padding:1rem 1.3rem;border-radius:16px}
+.valores{text-align:center;padding:1.4rem 0 .4rem;font-size:.76rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--verde-claro)}
+
+/* Seções */
+section{padding:var(--sec-y) 0 0}
+.sec-head{text-align:center;max-width:44rem;margin:0 auto clamp(2rem,4.5vw,3rem)}
+.sec-head .eyebrow{justify-content:center}
+.sec-head .eyebrow:after{content:"";width:34px;height:1.5px;background:var(--dourado);flex:0 0 auto}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(1.95rem,1.45rem + 2.2vw,2.8rem);line-height:1.2;color:var(--verde);margin:.9rem 0 .8rem;text-wrap:balance}
+.sub{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.5rem)}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(1.5rem,3vw,2.1rem);box-shadow:var(--sombra-suave);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card .tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);border:1px solid var(--dourado-claro);border-radius:999px;padding:.32rem .85rem}
+.card h3{font-family:Georgia,serif;font-weight:400;font-size:1.34rem;color:var(--verde);margin:1rem 0 .6rem;line-height:1.3}
+.card p{font-size:.97rem;color:var(--muted)}
+
+/* Método */
+.metodo{position:relative;overflow:hidden;background:linear-gradient(155deg,var(--verde) 52%,var(--verde-2));color:#eef3ec;border-radius:var(--raio-grande);padding:clamp(2.4rem,5.5vw,4rem);box-shadow:var(--sombra)}
+.metodo:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;border:1.5px solid rgba(227,200,120,.22);right:-220px;top:-260px;pointer-events:none}
+.metodo:after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:1.5px solid rgba(227,200,120,.14);right:-120px;top:-160px;pointer-events:none}
+.metodo .grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:center}
+.metodo .eyebrow{color:var(--dourado-claro)}
+.metodo .eyebrow:before{background:var(--dourado-claro)}
+.metodo h2{color:#fff}
+.metodo .frase{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.3rem,1.1rem + 1vw,1.7rem);line-height:1.5;color:var(--dourado-claro);margin-bottom:1.1rem}
+.metodo p{color:#d7e2d5}
+.metodo ul{list-style:none}
+.metodo li{display:flex;gap:1.1rem;padding:1.05rem 0;border-bottom:1px solid rgba(227,200,120,.28);color:#e6eee4}
+.metodo li:last-child{border-bottom:none}
+.metodo .num{flex:0 0 34px;width:34px;height:34px;border:1.5px solid var(--dourado);border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:.9rem;color:var(--dourado-claro)}
+.metodo li b{color:#fff}
+
+/* Tratamentos */
+.grupo{margin-bottom:clamp(2.2rem,5vw,3.2rem)}
+.grupo:last-child{margin-bottom:0}
+.grupo>h3{display:flex;align-items:center;gap:1rem;font-size:.78rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--verde-claro);margin-bottom:1.4rem}
+.grupo>h3:after{content:"";flex:1;height:1px;background:var(--linha)}
+.servico{display:flex;flex-direction:column;height:100%;background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:clamp(1.4rem,2.6vw,1.9rem);box-shadow:var(--sombra-suave);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.servico:hover{transform:translateY(-4px);box-shadow:var(--sombra);border-color:var(--dourado-claro)}
+.servico h4{font-family:Georgia,serif;font-weight:400;font-size:1.26rem;color:var(--verde);margin-bottom:.5rem}
+.servico p{font-size:.96rem;color:var(--muted);margin-bottom:1.3rem;flex:1}
+.servico a{align-self:flex-start;font-size:.9rem;font-weight:700;color:var(--zap-escuro);text-decoration:none;border-bottom:1.5px solid var(--dourado-claro);padding-bottom:.15rem;transition:color .2s ease,border-color .2s ease}
+.servico a:hover{color:var(--verde);border-color:var(--dourado)}
+
+/* Reconhecimento */
+.reconhecimento{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--verde-2),var(--verde) 60%);border-radius:var(--raio-grande);padding:clamp(2.6rem,6vw,4rem) clamp(1.6rem,5vw,3rem);text-align:center;color:#eef3ec;box-shadow:var(--sombra)}
+.reconhecimento:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:1.5px solid rgba(227,200,120,.18);left:50%;top:-340px;transform:translateX(-50%);pointer-events:none}
+.reconhecimento .trofeu{position:relative;width:58px;height:58px;margin:0 auto 1.4rem;border:1.5px solid var(--dourado);border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:var(--dourado-claro);background:rgba(7,35,26,.35)}
+.reconhecimento blockquote{position:relative;font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.32rem,1.1rem + 1.1vw,1.8rem);line-height:1.5;color:#fff;max-width:46rem;margin:0 auto .9rem;text-wrap:balance}
+.reconhecimento small{position:relative;letter-spacing:.22em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:var(--dourado-claro)}
+.reconhecimento .divisor{position:relative;width:52px;height:1px;background:rgba(227,200,120,.5);margin:2.2rem auto}
+
+/* Frases */
+.frases{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.5rem)}
+.frase-card{background:var(--branco);border:1px solid var(--linha);border-top:3px solid var(--dourado);border-radius:0 0 var(--raio) var(--raio);padding:clamp(1.4rem,2.6vw,1.9rem);box-shadow:var(--sombra-suave);font-family:Georgia,serif;font-style:italic;font-size:1.07rem;line-height:1.6;color:var(--verde);transition:transform .25s ease,box-shadow .25s ease}
+.frase-card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.frase-card small{display:block;margin-top:1rem;font-family:"Segoe UI",system-ui,Arial,sans-serif;font-style:normal;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--verde-claro)}
+
+/* Foto da clínica */
+.clinica-foto{border-radius:var(--raio-grande);overflow:hidden;position:relative;margin:0;box-shadow:var(--sombra)}
+.clinica-foto img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;object-position:center 35%}
+.clinica-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:3.2rem clamp(1.4rem,4vw,2.4rem) 1.5rem;background:linear-gradient(transparent,rgba(7,35,26,.88));color:#fff;font-family:Georgia,serif;font-style:italic;font-size:clamp(1rem,.95rem + .3vw,1.12rem)}
+
+/* Informações */
+.info{background:linear-gradient(155deg,var(--verde) 55%,var(--verde-2));color:#eef3ec;border-radius:var(--raio-grande);padding:clamp(2.6rem,6vw,4rem) clamp(1.6rem,5vw,3.5rem);box-shadow:var(--sombra)}
+.info .sec-head{margin-bottom:2.4rem}
+.info .eyebrow{color:var(--dourado-claro)}
+.info .eyebrow:before,.info .eyebrow:after{background:var(--dourado-claro)}
+.info h2{color:#fff}
+.info .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.6rem,4vw,2.5rem);text-align:center}
+.info h3{color:var(--dourado-claro);margin-bottom:.7rem;text-transform:uppercase;letter-spacing:.24em;font-size:.76rem;font-weight:700}
+.info p{color:#d7e2d5;line-height:1.85}
+.info a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(227,200,120,.6);transition:color .2s ease}
+.info a:hover{color:var(--dourado-claro)}
+
+/* Rodapé */
+footer{border-top:1px solid var(--linha);margin-top:var(--sec-y);padding:3rem var(--pad-x) 4rem;text-align:center}
+.footer-marca{font-family:Georgia,serif;font-size:1.38rem;color:var(--verde)}
+.footer-sub{font-size:.66rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--verde-claro);margin-top:.4rem}
+footer .credito{font-size:.82rem;color:var(--muted);max-width:40rem;margin:1.4rem auto 0;line-height:1.7}
+footer .banner-rodape{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:1.6rem;color:#8aa08d}
+
+/* Tablet */
+@media(max-width:1020px){
+  .cards,.frases{grid-template-columns:repeat(2,1fr)}
+  .grupo .cards>.servico:last-child:nth-child(odd){grid-column:span 2}
+}
+@media(max-width:900px){
+  nav a:not(.btn-header){display:none}
+  .hero{grid-template-columns:1fr;gap:2.8rem}
+  .hero-foto{justify-self:center;max-width:480px}
+  .hero-foto:before{inset:16px -12px -16px 16px}
+  .metodo .grid{grid-template-columns:1fr}
+  .clinica-foto img{aspect-ratio:4/3}
+  .info .grid{grid-template-columns:1fr;gap:2rem}
+}
+/* Celular */
+@media(max-width:620px){
+  .cards,.frases{grid-template-columns:1fr}
+  .grupo .cards>.servico:last-child:nth-child(odd){grid-column:auto}
+  .marca-sub{display:none}
+  .monograma{width:42px;height:42px;flex-basis:42px}
+  .hero-acoes .btn,.hero-acoes .btn-ghost{flex:1 1 100%}
+  .valores{letter-spacing:.22em;line-height:2}
+  .clinica-foto img{aspect-ratio:1/1}
+}
+@media(max-width:400px){
+  .btn-header{padding:.55rem 1.05rem;font-size:.85rem}
+  .marca-nome{font-size:1.02rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="banner">Ensaio interno · não publicar · não enviar</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="marca" href="#" aria-label="Clínica Dra. Gabriella Melo — início">
+      <span class="monograma" aria-hidden="true">GM</span>
+      <span>
+        <span class="marca-nome">Dra. Gabriella Melo</span>
+        <span class="marca-sub">Harmonização Facial e Corporal</span>
+      </span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#metodo">Método GM POWER</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#onde">Onde encontrar</a>
+      <a class="btn btn-header" href="https://wa.me/5599984466921?text=Oi%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Gabriella%20Melo">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="hero">
+  <div class="reveal">
+    <p class="eyebrow">Clínica reinaugurada em julho de 2026 · Bacabal</p>
+    <h1>Emagreça com saúde, segurança e <em>resultados reais</em></h1>
+    <p class="lead">Harmonização facial e corporal e o Método GM POWER, criado pela Dra. Gabriella Melo. Atendimento em Bacabal e São Luís, com avaliação pelo WhatsApp.</p>
+    <div class="hero-acoes">
+      <a class="btn" href="https://wa.me/5599984466921?text=Oi%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Gabriella%20Melo">Agendar avaliação</a>
+      <a class="btn-ghost" href="#tratamentos">Ver tratamentos</a>
+    </div>
+    <p class="hero-nota"><b>Bacabal</b> · Rua da Forquilha, 300, Centro &nbsp;|&nbsp; <b>São Luís</b> · agenda pelo WhatsApp</p>
+  </div>
+  <figure class="hero-foto reveal">
+    <img src="assets/gabriella-retrato.jpg" alt="Dra. Gabriella Melo na clínica, em Bacabal" width="640" height="640" fetchpriority="high">
+    <figcaption>"Reze muito. Um dia você acorda dentro da sua oração."</figcaption>
+  </figure>
+</div>
+
+<p class="valores reveal">Determinação · Crescimento · Coragem</p>
+
+<section aria-labelledby="clinica-titulo">
+  <div class="sec-head reveal">
+    <p class="eyebrow">A clínica</p>
+    <h2 id="clinica-titulo">Uma clínica, duas cidades</h2>
+    <p class="sub">Em julho de 2026 a Dra. Gabriella reinaugurou a clínica em Bacabal, ao lado do Posto SC e da Smart Fit, na Forquilha. O atendimento também acontece em São Luís.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><span class="tag">Bacabal</span><h3>Clínica nova, estrutura completa</h3><p>Recepção em mármore, cadeiras douradas, espelhos grandes e salas de atendimento. Rua da Forquilha, 300, Loja 01, Centro.</p></article>
+    <article class="card reveal"><span class="tag">São Luís</span><h3>Atendimento na capital</h3><p>A Dra. Gabriella também atende em São Luís. Chame no WhatsApp e confirme a próxima agenda na capital.</p></article>
+    <article class="card reveal"><span class="tag">Reconhecimento</span><h3>Troféu Bacaba 2026</h3><p>Reconhecimento na categoria clínica de estética, com presença confirmada na premiação de setembro de 2026, no Colégio SESI.</p></article>
+  </div>
+</section>
+
+<section id="metodo" aria-labelledby="metodo-titulo">
+  <div class="metodo reveal">
+    <div class="grid">
+      <div>
+        <p class="eyebrow">Protocolo próprio</p>
+        <h2 id="metodo-titulo">Método GM POWER</h2>
+        <p class="frase">"Mais que uma corrida, um estilo de vida."</p>
+        <p>Protocolo próprio de emagrecimento da Dra. Gabriella, com acompanhamento profissional. Em novembro de 2026, o método virou até corrida: a 1ª GM Power Run tomou a Avenida João Alberto, em Bacabal, com kit do atleta, medalha e premiação.</p>
+      </div>
+      <ul>
+        <li><span class="num" aria-hidden="true">1</span><span><b>Protocolo personalizado</b> — montado para o seu corpo e a sua rotina, não dieta da moda.</span></li>
+        <li><span class="num" aria-hidden="true">2</span><span><b>Acompanhamento</b> — evolução acompanhada de perto pela equipe da clínica.</span></li>
+        <li><span class="num" aria-hidden="true">3</span><span><b>Corpo e rosto</b> — emagrecimento junto com harmonização corporal e facial.</span></li>
+        <li><span class="num" aria-hidden="true">4</span><span><b>Comunidade</b> — a GM Power Run reuniu corredores de Bacabal e região na primeira edição.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="tratamentos" aria-labelledby="tratamentos-titulo">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Tratamentos</p>
+    <h2 id="tratamentos-titulo">Cuidado para corpo e rosto</h2>
+    <p class="sub">Valores definidos na avaliação, conforme o seu caso. Toque em um tratamento para chamar no WhatsApp já dizendo o que você procura.</p>
+  </div>
+
+  <div class="grupo">
+    <h3>Emagrecimento e corpo</h3>
+    <div class="cards">
+      <article class="servico reveal"><h4>Método GM POWER</h4><p>Protocolo de emagrecimento com acompanhamento profissional.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20do%20M%C3%A9todo%20GM%20POWER">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Criolipólise</h4><p>Tratamento para gordura localizada com tecnologia de resfriamento.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20da%20criolip%C3%B3lise">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Gordura localizada</h4><p>Protocolos corporais para medidas e contorno.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20tratar%20gordura%20localizada">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Drenagem linfática</h4><p>Para retenção de líquido, leveza e recuperação do corpo.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20agendar%20drenagem%20linf%C3%A1tica">Chamar no WhatsApp →</a></article>
+    </div>
+  </div>
+
+  <div class="grupo">
+    <h3>Rosto</h3>
+    <div class="cards">
+      <article class="servico reveal"><h4>Harmonização facial</h4><p>Equilíbrio e proporção do rosto, com naturalidade.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20de%20harmoniza%C3%A7%C3%A3o%20facial">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Botox</h4><p>Suavizar linhas de expressão e manter a pele jovem e saudável.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20do%20botox">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Preenchimento</h4><p>Volume e contorno onde o rosto pede.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20de%20preenchimento">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Bioestimuladores</h4><p>Estímulo de colágeno para firmeza e qualidade da pele.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20saber%20de%20bioestimuladores">Chamar no WhatsApp →</a></article>
+      <article class="servico reveal"><h4>Limpeza de pele</h4><p>Cuidado e renovação da pele do rosto.</p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20agendar%20limpeza%20de%20pele">Chamar no WhatsApp →</a></article>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Reconhecimento">
+  <div class="reconhecimento reveal">
+    <div class="trofeu" aria-hidden="true">★</div>
+    <blockquote>"Parabenizamos Dra. Gabriella Melo pelo trabalho prestado e reconhecimento do público."</blockquote>
+    <small>Troféu Bacaba 2026 · Categoria clínica de estética</small>
+    <div class="divisor"></div>
+    <blockquote>"Referência no que faz. Parabéns, Dra. Gabriella Melo."</blockquote>
+    <small>Comentário público na premiação · agosto de 2026</small>
+  </div>
+</section>
+
+<section aria-labelledby="frases-titulo">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Fé e gratidão</p>
+    <h2 id="frases-titulo">Nas palavras dela</h2>
+    <p class="sub">Fé, gratidão e trabalho aparecem em tudo que a Dra. Gabriella publica.</p>
+  </div>
+  <div class="frases">
+    <blockquote class="frase-card reveal">"Dias felizes, coração grato e a certeza de que Deus está em cada detalhe."<small>Instagram · julho de 2026</small></blockquote>
+    <blockquote class="frase-card reveal">"Dias lindos e abençoados!"<small>Instagram · agosto de 2026</small></blockquote>
+    <blockquote class="frase-card reveal">"BACABAL, PREPARA O TÊNIS! Vem aí a GM POWER RUN, um evento preparado com muito carinho."<small>Instagram · outubro de 2026</small></blockquote>
+  </div>
+</section>
+
+<section aria-label="Foto da clínica">
+  <figure class="clinica-foto reveal">
+    <img src="assets/gabriella-lustre.jpg" alt="Interior da clínica da Dra. Gabriella Melo" width="640" height="430" loading="lazy">
+    <figcaption>A clínica reinaugurada na Forquilha, em Bacabal.</figcaption>
+  </figure>
+</section>
+
+<section id="onde" aria-labelledby="onde-titulo">
+  <div class="info reveal">
+    <div class="sec-head">
+      <p class="eyebrow">Visite a clínica</p>
+      <h2 id="onde-titulo">Onde encontrar</h2>
+    </div>
+    <div class="grid">
+      <div><h3>Bacabal</h3><p>Rua da Forquilha, 300, Loja 01<br>Centro, ao lado do Posto SC<br>e da Smart Fit</p></div>
+      <div><h3>Horário</h3><p>Segunda a sexta, 8h às 17h<br>Sábado, 8h às 12h</p></div>
+      <div><h3>Agendamento</h3><p><a href="https://wa.me/5599984466921?text=Oi%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o">WhatsApp (99) 98446-6921</a><br><a href="https://www.instagram.com/dragabriellamelo/">@dragabriellamelo</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-marca">Clínica Dra. Gabriella Melo</div>
+  <div class="footer-sub">Bacabal e São Luís · Maranhão</div>
+  <p class="credito">Fotos do Instagram @dragabriellamelo. Na página oficial entram os arquivos originais da clínica.</p>
+  <div class="banner-rodape">Ensaio interno · não publicar · não enviar</div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){
+    els.forEach(function(el){el.classList.add('on')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}
+    });
+  },{threshold:.05,rootMargin:'0px 0px 12% 0px'});
+  els.forEach(function(el){io.observe(el)});
+  /* Trava de segurança: conteúdo nunca fica escondido */
+  setTimeout(function(){els.forEach(function(el){el.classList.add('on')})},6000);
+})();
+</script>
+</body>
+</html>
